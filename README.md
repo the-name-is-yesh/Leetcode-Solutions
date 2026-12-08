@@ -13,6 +13,7 @@ My solutions to LeetCode problems, implemented in Python and C++, covering data 
 | [0048-rotate-image](https://github.com/the-name-is-yesh/Leetcode-Solutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/the-name-is-yesh/Leetcode-Solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/the-name-is-yesh/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
+| [0078-subsets](https://github.com/the-name-is-yesh/Leetcode-Solutions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/the-name-is-yesh/Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/the-name-is-yesh/Leetcode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0209-minimum-size-subarray-sum](https://github.com/the-name-is-yesh/Leetcode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
@@ -208,6 +209,7 @@ My solutions to LeetCode problems, implemented in Python and C++, covering data 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/the-name-is-yesh/Leetcode-Solutions/tree/master/0078-subsets) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/the-name-is-yesh/Leetcode-Solutions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Queue
 |  |
@@ -264,4 +266,8 @@ My solutions to LeetCode problems, implemented in Python and C++, covering data 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/the-name-is-yesh/Leetcode-Solutions/tree/master/0239-sliding-window-maximum) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/the-name-is-yesh/Leetcode-Solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
